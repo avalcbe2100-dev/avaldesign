@@ -324,8 +324,10 @@ dialog.reel-dialog::backdrop { overflow: hidden; overscroll-behavior: contain; b
 .footer-hours dt { margin: 0; color: rgb(255 242 229 / 84%); font-weight: 500; }
 .footer-hours dd { margin: 0; color: var(--ivory); font-weight: 600; white-space: nowrap; }
 .footer-hours > div.is-closed dd { color: var(--blush); }
-.footer-bottom { margin-top: 30px; padding: 16px 68px 0 0; border-top: 1px solid rgb(198 161 91 / 24%); font-size: 11px; color: rgb(255 242 229 / 70%); }
+.footer-bottom { margin-top: 30px; padding: 16px 68px 0 0; border-top: 1px solid rgb(198 161 91 / 24%); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; font-size: 11px; color: rgb(255 242 229 / 70%); }
 .footer-bottom p { margin: 0; }
+.footer-credit { display: inline-flex; align-items: center; gap: 7px; font-size: 11px; color: rgb(255 242 229 / 70%); }
+.footer-credit-logo { width: 20px; height: 20px; flex: 0 0 auto; object-fit: contain; }
 
 @media (max-width: 900px) {
   .header-inner { min-height: 70px; }

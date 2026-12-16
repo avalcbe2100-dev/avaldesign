@@ -98,6 +98,16 @@ export function SiteFooter() {
 
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Aval Designs · Kattoor, Coimbatore</p>
+          <div className="footer-credit">
+            <span>Designed by</span>
+            <Image
+              className="footer-credit-logo"
+              src="/designed-by-logo.png"
+              alt="Designer logo"
+              width={20}
+              height={20}
+            />
+          </div>
         </div>
       </div>
     </footer>
