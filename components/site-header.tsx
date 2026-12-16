@@ -8,6 +8,7 @@ import { getWhatsAppBookingUrl } from '@/lib/studio-info'
 
 const links = [
   { href: '/', label: 'Home' },
+  { href: '/story', label: 'Story' },
   { href: '/services', label: 'Services' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/contact', label: 'Contact' },
@@ -20,7 +21,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <Link href="/" className="brand" aria-label="Aval Designs home" onClick={() => setOpen(false)}>
-          <Image className="brand-mark" src="/aval-logo-original.png" alt="Aval Designs original circular logo" width={52} height={52} priority />
+          <Image className="brand-mark" src="/aval-logo-burgundy.png" alt="Aval Designs logo" width={52} height={52} priority />
           <span className="brand-copy font-serif"><span>AVAL</span><span>DESIGNS</span><small>KATTOOR, COIMBATORE</small></span>
         </Link>
         <button className="menu-toggle" type="button" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} onClick={() => setOpen(!open)}>

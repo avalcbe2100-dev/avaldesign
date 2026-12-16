@@ -6,6 +6,7 @@ import { STUDIO_INFO, STUDIO_MAP_URL, getWhatsAppBookingUrl } from '@/lib/studio
 
 const links = [
   { href: '/', label: 'Home' },
+  { href: '/story', label: 'Story' },
   { href: '/services', label: 'Services' },
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/contact', label: 'Contact' },
@@ -18,7 +19,7 @@ export function SiteFooter() {
         <div className="footer-grid">
           <div className="footer-col-brand">
             <Link href="/" className="brand footer-brand" aria-label="Aval Designs home">
-              <Image className="brand-mark" src="/aval-logo-original.png" alt="" width={48} height={48} />
+              <Image className="brand-mark" src="/aval-logo-burgundy.png" alt="" width={48} height={48} />
               <span className="brand-copy">
                 <span>AVAL</span>
                 <span>DESIGNS</span>

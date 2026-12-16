@@ -14,16 +14,16 @@ export default function HomePage() {
   return (
     <main>
       <section className="home-hero page-shell">
-        <div className="hero-copy">
-          <p className="eyebrow eyebrow-light"><span /> AVAL DESIGNS · COIMBATORE</p>
-          <h1>Crafting<br />Elegance,<br />Stitching Dreams</h1>
-          <p className="hero-subtitle">Fashion Designing <i>·</i> Custom Tailoring<br />Blouse Stitching &amp; More</p>
-          <Link className="button button-gold" href="/about">Explore Our Studio <span aria-hidden="true">→</span></Link>
-          <a className="scroll-cue" href="#studio-services"><span>↓</span> Scroll Down</a>
-        </div>
-        <div className="hero-image-wrap">
-          <Image src="/aval/storefront-full.webp" alt="Complete Aval Designs storefront with its pink stone facade, gold signage, and display windows" fill priority sizes="(max-width: 760px) 100vw, 78vw" className="hero-building-image" />
-        </div>
+        <h1 className="visually-hidden">Aval celebrates her — A mother who crafts for the women who wear their stories boldly.</h1>
+        <Image
+          src="/aval/hero-banner.jpg"
+          alt="Aval celebrates her — A mother who crafts for the women who wear their stories boldly."
+          width={1024}
+          height={341}
+          priority
+          sizes="(max-width: 680px) calc(100vw - 28px), min(1456px, calc(100vw - 48px))"
+          className="hero-banner-img"
+        />
       </section>
 
       <section className="service-ribbon page-shell" id="studio-services" aria-label="Studio services">

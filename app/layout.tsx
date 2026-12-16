@@ -12,7 +12,7 @@ const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans' })
 export const metadata: Metadata = {
   title: 'Aval Designs | Fashion, Tailoring & Blouse Stitching in Coimbatore',
   description: 'Aval Designs is a fashion design and tailoring studio in Kattoor, Coimbatore. Discover custom tailoring, blouse stitching, bridal and occasion wear.',
-  icons: { icon: '/aval-logo-original.png', apple: '/aval-logo-original.png' },
+  icons: { icon: '/aval-logo-burgundy.png', apple: '/aval-logo-burgundy.png' },
 }
 
 export const viewport: Viewport = {
