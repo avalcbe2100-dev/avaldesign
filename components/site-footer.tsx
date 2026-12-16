@@ -104,8 +104,8 @@ export function SiteFooter() {
               className="footer-credit-logo"
               src="/designed-by-logo.png"
               alt="Designer logo"
-              width={20}
-              height={20}
+              width={22}
+              height={22}
             />
           </div>
         </div>
