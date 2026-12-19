@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { Suspense } from 'react'
 import { Clock3, MapPin, Phone, Star } from 'lucide-react'
 import { ContactForm } from '@/components/contact-form'
 
@@ -9,8 +10,7 @@ const hours = [
 const address = 'No 82, Regal complex, Ranga Konar St, Kattoor, Anupperpalayam, Ram Nagar, Coimbatore, Tamil Nadu 641009'
 const mapUrl = `https://maps.google.com/?q=${encodeURIComponent(address)}`
 
-export default async function ContactPage({ searchParams }: { searchParams: Promise<{ service?: string }> }) {
-  const { service = '' } = await searchParams
+export default function ContactPage() {
   return <main className="page-shell inner-page contact-page">
     <section className="contact-layout">
       <div className="contact-photo"><Image src="/aval/interior-reference.png" alt="Aval Designs boutique interior pictured in the supplied design reference" fill sizes="(max-width: 850px) 100vw, 42vw" className="cover-image" /><span className="photo-caption">AVAL DESIGNS · KATTOOR</span></div>
@@ -23,7 +23,9 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
           <div className="detail-rating"><span className="detail-icon"><Star size={17} /></span><span><strong>5.0</strong> · 5 Reviews</span></div>
           <div className="detail-hours"><span className="detail-icon"><Clock3 size={17} /></span><details><summary>Studio hours</summary><dl>{hours.map(([day, time]) => <div key={day}><dt>{day}</dt><dd>{time}</dd></div>)}</dl></details></div>
         </div>
-        <ContactForm selectedService={service} />
+        <Suspense fallback={<div className="contact-form" aria-busy="true" />}>
+          <ContactForm />
+        </Suspense>
         <Link className="suggest-hours" href={mapUrl} target="_blank">Suggest new hours <span aria-hidden="true">↗</span></Link>
       </div>
     </section>
