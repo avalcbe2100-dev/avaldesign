@@ -13,7 +13,7 @@ const mapUrl = `https://maps.google.com/?q=${encodeURIComponent(address)}`
 export default function ContactPage() {
   return <main className="page-shell inner-page contact-page">
     <section className="contact-layout">
-      <div className="contact-photo"><Image src="/aval/interior-reference.png" alt="Aval Designs boutique interior pictured in the supplied design reference" fill sizes="(max-width: 850px) 100vw, 42vw" className="cover-image" /><span className="photo-caption">AVAL DESIGNS · KATTOOR</span></div>
+      <div className="contact-photo"><Image src="/aval/studio-interior.jpg" alt="Aval Designs studio interior featuring the gold logo and lettering on a fluted wooden panel set against a greenery wall" fill sizes="(max-width: 850px) 100vw, 42vw" className="cover-image" style={{ objectPosition: 'center 35%' }} /><span className="photo-caption">AVAL DESIGNS · KATTOOR</span></div>
       <div className="contact-content">
         <p className="eyebrow"><span /> GET IN TOUCH <span /></p>
         <h1>Let&apos;s Create<br />Something Beautiful Together</h1>

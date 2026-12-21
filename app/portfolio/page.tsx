@@ -5,7 +5,7 @@ import { PORTFOLIO_VIDEOS } from '@/lib/portfolio-videos'
 export const metadata: Metadata = {
   title: 'Portfolio | Aval Designs — Our Work & Customer Showcase',
   description:
-    'Watch real customer fittings, hand-embroidered bridal blouses, custom anarkalis, and occasion wear tailored by Aval Designs in Kattoor, Coimbatore.',
+    'Watch real customer fittings, hand-embroidered bridal blouses, festive cotton dresses, and occasion wear tailored by Aval Designs in Kattoor, Coimbatore.',
 }
 
 export default function PortfolioPage() {

@@ -154,11 +154,13 @@ export function StoryShowcase({ chapters }: { chapters: StoryChapter[] }) {
       <section className="story-hero" aria-labelledby="story-page-title">
         <div className="story-hero-copy">
           <p className="eyebrow eyebrow-light">
-            <span /> AVAL DESIGNS · THREE CHAPTERS <span />
+            <span /> AVAL DESIGNS · HEIRLOOM &amp; THREE CHAPTERS <span />
           </p>
           <h1 id="story-page-title">Story</h1>
           <p className="story-hero-lead">
-            Every stitch carries a memory—from a child&apos;s first silk twirl to sunlit Pongal harvest mornings and quiet hours shaping bespoke silhouettes in our Coimbatore studio.
+            <strong>Aval Designs</strong>
+            <br />
+            A space for thoughtfully designed outfits and exceptional craftsmanship. Specialising in bespoke bridal blouses, traditional ensembles, contemporary Indo-Western wear, intricate embroidery designs and customised kidswear. Every piece is tailored with creativity, attention to detail and a focus on bringing your vision to life.
           </p>
 
           <div className="story-filter-bar" role="group" aria-label="Filter story categories">
