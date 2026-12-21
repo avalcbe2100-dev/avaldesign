@@ -22,7 +22,7 @@ export function SiteHeader() {
       <div className="header-inner">
         <Link href="/" className="brand" aria-label="Aval Designs home" onClick={() => setOpen(false)}>
           <Image className="brand-mark" src="/aval-logo-burgundy.png" alt="Aval Designs logo" width={52} height={52} priority />
-          <span className="brand-copy font-serif"><span>AVAL</span><span>DESIGNS</span><small>KATTOOR, COIMBATORE</small></span>
+          <span className="brand-copy font-serif"><span>AVAL</span><span>DESIGNS</span></span>
         </Link>
         <button className="menu-toggle" type="button" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <X size={21} /> : <Menu size={21} />}
