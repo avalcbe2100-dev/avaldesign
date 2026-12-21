@@ -2,7 +2,8 @@
 
 import { ArrowRight, ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import type { StoryCategoryId, StoryChapter, StoryPhoto } from '@/lib/story-chapters'
+import { HeirloomStoryFrame } from '@/components/heirloom-story-frame'
+import { HEIRLOOM_SLIDES, type StoryCategoryId, type StoryChapter, type StoryPhoto } from '@/lib/story-chapters'
 import { getWhatsAppBookingUrl } from '@/lib/studio-info'
 
 type StoryFilter = 'all' | StoryCategoryId
@@ -200,6 +201,8 @@ export function StoryShowcase({ chapters }: { chapters: StoryChapter[] }) {
           ))}
         </div>
       </section>
+
+      <HeirloomStoryFrame slides={HEIRLOOM_SLIDES} />
 
       <div className="story-chapters">
         {visibleChapters.map((chapter, chapterIndex) => (

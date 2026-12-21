@@ -20,6 +20,98 @@ export interface StoryChapter {
   photos: StoryPhoto[]
 }
 
+export interface HeirloomSlide {
+  id: string
+  slideNumber: string
+  label: string
+  title: string
+  caption: string
+  image: string
+  width: number
+  height: number
+  alt: string
+}
+
+export const HEIRLOOM_SLIDES: HeirloomSlide[] = [
+  {
+    id: 'heirloom-1',
+    slideNumber: '01',
+    label: 'A Keepsake, Reimagined',
+    title: "Amma's saree. Her lehenga.",
+    caption: 'How 33 years of cherished memory became a custom engagement-day outfit.',
+    image: '/aval/story/heirloom/slide-1.jpg',
+    width: 701,
+    height: 882,
+    alt: "Amma's saree reimagined into Yashita's engagement lehenga — cover slide",
+  },
+  {
+    id: 'heirloom-2',
+    slideNumber: '02',
+    label: 'Before It All',
+    title: '33 years ago',
+    caption: "Amma's pre-wedding Banaras Pattu — the one she wore as a bride-to-be.",
+    image: '/aval/story/heirloom/slide-2.jpg',
+    width: 666,
+    height: 871,
+    alt: "Vintage photographs of Amma wearing her pre-wedding Banaras Pattu saree 33 years ago",
+  },
+  {
+    id: 'heirloom-3',
+    slideNumber: '03',
+    label: 'The Idea',
+    title: 'Saved just as new.',
+    caption: "Yashita wanted to wear something of Amma's on her engagement. This was the one.",
+    image: '/aval/story/heirloom/slide-3.jpg',
+    width: 666,
+    height: 871,
+    alt: 'Amma unfolding and admiring her preserved golden Banaras Pattu saree',
+  },
+  {
+    id: 'heirloom-4',
+    slideNumber: '04',
+    label: 'Sourcing',
+    title: 'Matching every thread.',
+    caption: "Silks, linings and tissue organza chosen to honour the pattu's colour and weight.",
+    image: '/aval/story/heirloom/slide-4.jpg',
+    width: 666,
+    height: 871,
+    alt: 'Colour-matching silks, linings and tissue organza against the heirloom Banaras Pattu',
+  },
+  {
+    id: 'heirloom-5',
+    slideNumber: '05',
+    label: 'The Trials',
+    title: 'Fitting, draping, reworking.',
+    caption: 'The skirt, pleats and borders placed with care — each fitting closer to her vision.',
+    image: '/aval/story/heirloom/slide-5.jpg',
+    width: 666,
+    height: 871,
+    alt: 'Studio fitting trials shaping the lehenga skirt, pleats and heirloom borders',
+  },
+  {
+    id: 'heirloom-6',
+    slideNumber: '06',
+    label: 'The Details',
+    title: 'Hand-embroidered florals',
+    caption: 'Scalloped sleeves, a sweeping back neckline and zardozi-style work — new craft on old silk.',
+    image: '/aval/story/heirloom/slide-6.jpg',
+    width: 681,
+    height: 867,
+    alt: 'Close-up of scalloped sleeves, sweeping back neckline and hand-embroidered floral zardozi work',
+  },
+  {
+    id: 'heirloom-7',
+    slideNumber: '07',
+    label: 'Engagement Day',
+    title: "Amma's pattu, now her own.",
+    caption: 'A mother’s wedding saree reborn for her daughter’s new beginning.',
+    image: '/aval/story/heirloom/slide-7.jpg',
+    width: 664,
+    height: 863,
+    alt: "Yashita and her fiancé smiling on engagement day in Amma's redesigned heirloom lehenga",
+  },
+]
+
 export const STORY_CHAPTERS: StoryChapter[] = [
   {
     id: 'kids-wear',
@@ -27,39 +119,39 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     category: 'Kids Wear',
     headline: 'Little Heirloom Moments',
     narrative:
-      'Childhood celebrations deserve outfits as joyful and gentle as the children who wear them. From handloom pattu pavadai woven with antique zari to cloud-soft tulle and twinkling satin frocks, every piece is measured for carefree movement and treasured family portraits.',
+      'Childhood celebrations deserve outfits as joyful and gentle as the children who wear them. From luminous champagne satin and playful double-ruffled pink frocks to sunlit yellow organza swirls and cloud-soft lavender tulle, every piece is tailored for carefree movement and treasured family portraits.',
     photos: [
       {
         id: 'kids-1',
-        title: 'Plum Silk & Checked Pattu',
+        title: 'Champagne Sequin Party Frock',
         image: '/aval/story/kids-1.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Keyhole plum raw silk bodice paired with handloom checked pattu and antique gold zari.',
+        width: 246,
+        height: 370,
+        caption: 'Soft golden satin frock embellished with geometric hand-sewn sequin motifs.',
         storyText:
-          'Designed for temple mornings and family milestones, this classic pattu silhouette pairs a deep plum raw-silk bodice with a dark handloom-checked skirt bordered in traditional woven gold.',
+          'Tailored with soft cotton lining inside and luminous champagne satin outside, delicate sequin scroll embroidery catches the studio light as she steps into her celebration.',
         serviceInterest: 'Kids Wear',
       },
       {
         id: 'kids-2',
-        title: 'Teal Silk & Brocade Waistband',
+        title: 'Blush Pink Diamond-Ruffle Frock',
         image: '/aval/story/kids-2.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Box-pleated teal handloom silk framed by maroon-and-gold brocade trim.',
+        width: 372,
+        height: 520,
+        caption: 'Textured diamond-patterned pink bodice paired with bold magenta-and-ivory ruffled tulle tiers.',
         storyText:
-          'Rich maroon zari borders frame the V-neckline, cap sleeves, and waist of this breathable teal silk dress—tailored with deep box pleats for effortless twirls.',
+          'Playful and photogenic from every angle, this sleeveless party frock blends a delicately patterned blush bodice with voluminous tulle skirts edged in vibrant magenta-and-white ruffled borders.',
         serviceInterest: 'Kids Wear',
       },
       {
         id: 'kids-3',
-        title: 'Champagne Sequin Party Frock',
+        title: 'Buttercream Organza Swirl Frock',
         image: '/aval/story/kids-3.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Soft golden satin frock embellished with geometric hand-sewn sequin motifs.',
+        width: 372,
+        height: 520,
+        caption: 'Pastel yellow organza frock with structured ribbon straps, spiral ruffles, and a sheer wing drape.',
         storyText:
-          'Tailored with soft cotton lining inside and luminous champagne satin outside, delicate sequin scroll embroidery catches the studio light as she steps into her celebration.',
+          'Designed to catch every breeze and twirl, crisp translucent organza ribbons spiral across the layered buttercream skirt, crowned by tailored bow-strap shoulders and a flowing sheer drape.',
         serviceInterest: 'Kids Wear',
       },
       {
@@ -135,51 +227,51 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     category: 'Product Design',
     headline: 'From Sketch to Sculpted Silhouette',
     narrative:
-      'Every Aval Designs garment starts on the studio form—pinning, pleating, and testing drape until structure and softness align. These studio product pieces showcase our signature architectural petals, scalloped brocade yokes, and delicate handwork.',
+      'Every Aval Designs garment starts on the studio form—pinning, pleating, and testing drape until structure and softness align. These studio product pieces showcase our signature colour-blocked silk half-sarees, notched zari collars, and tailored puff-sleeve silhouettes.',
     photos: [
       {
         id: 'product-1',
-        title: 'Crimson Sculpted-Petal Gown',
+        title: 'Magenta Silk & Purple Pleated Drape',
         image: '/aval/story/product-1.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Hand-layered 3D crimson silk petals cascading from a boned sweetheart bodice.',
+        width: 374,
+        height: 522,
+        caption: 'Rani-magenta silk half-saree paired with puff sleeves and a deep plum-purple pleated drape.',
         storyText:
-          'Each oversized silk petal is individually shaped, edge-finished, and accented with metallic beadwork to build rich dimensional texture across the full-length skirt.',
+          'Tailored on the studio form for crisp movement, this jewel-toned silk pairing contrasts a woven gold-bordered magenta skirt and sweetheart puff-sleeve blouse with finely pleated royal purple silk.',
         serviceInterest: 'Fashion Designing',
       },
       {
         id: 'product-2',
-        title: 'Mauve & Scalloped Brocade Halter',
+        title: 'Crimson Zari Collar & Violet Skirt',
         image: '/aval/story/product-2.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Fluid dusty-mauve pleated georgette paired with a scalloped ivory-gold brocade yoke.',
+        width: 374,
+        height: 522,
+        caption: 'Structured crimson jacket blouse with notched zari collar and puff sleeves over violet silk.',
         storyText:
-          'Fine knife-gathers fall seamlessly from a custom-cut scalloped brocade collar—blending effortless Indo-Western movement with classic Banarasi motifs.',
-        serviceInterest: 'Fashion Designing',
+          'A sharp notched zari collar, covered fabric buttons, and metallic-weave puff sleeves turn a classic box-pleated violet pattu skirt with crimson border into a bold bespoke statement.',
+        serviceInterest: 'Custom Tailoring',
       },
       {
         id: 'product-3',
-        title: 'Olive Organza Starburst Kurta',
+        title: 'Seafoam Silk & Crimson Zari Drape',
         image: '/aval/story/product-3.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Moss-olive silk kurta with sheer organza sleeves and cascading starburst handwork.',
+        width: 374,
+        height: 521,
+        caption: 'Mint-seafoam silk half-saree with square-neck puff sleeves and a crimson gold-striped drape.',
         storyText:
-          'Delicate metallic vines and starburst sequins radiate around the scoop neckline and sheer organza cuffs, offering understated evening poise.',
+          'Cool seafoam handloom silk meets dramatic warmth in this studio-finished half-saree, styled with soft gathered puff sleeves and a crisp crimson drape banded in antique gold zari.',
         serviceInterest: 'Custom Tailoring',
       },
       {
         id: 'product-4',
-        title: 'Crimson Collar & Zari Puff Set',
+        title: 'Mustard Bustier & Ivory Draped Skirt',
         image: '/aval/story/product-4.jpg',
-        width: 800,
-        height: 1200,
-        caption: 'Structured crimson jacket blouse with zari collar and puff sleeves over violet silk.',
+        width: 346,
+        height: 511,
+        caption: 'Structured yellow embroidered bustier corset paired with a fluid ivory twist-draped satin skirt.',
         storyText:
-          'A sharp notched zari collar, covered fabric buttons, and metallic-weave puff sleeves turn a classic pattu skirt pairing into a bold bespoke statement.',
-        serviceInterest: 'Custom Tailoring',
+          'Modern studio draping meets delicate metallic-gold accents—this sculpted mustard bustier with sleek shoulder straps pairs effortlessly with a luminous ivory satin skirt gathered neatly at the waist.',
+        serviceInterest: 'Fashion Designing',
       },
     ],
   },

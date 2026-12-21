@@ -287,6 +287,59 @@ dialog.reel-dialog::backdrop { overflow: hidden; overscroll-behavior: contain; b
 .story-dialog-media img { display: block; width: auto; max-width: 100%; height: auto; max-height: min(76dvh, 640px); aspect-ratio: 2 / 3; object-fit: cover; border-radius: 10px; }
 .story-dialog-caption { margin: 0; font-size: 13px; line-height: 1.55; color: var(--navy); }
 
+.heirloom-frame { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: clamp(28px, 4vw, 56px); align-items: center; padding: clamp(22px, 3vw, 34px) 0 clamp(26px, 3.6vw, 40px); border-block: 1px solid rgb(198 161 91 / 36%); background: transparent; color: var(--navy); }
+.heirloom-copy { display: flex; flex-direction: column; align-items: flex-start; min-inline-size: 0; }
+.heirloom-copy .eyebrow { margin-bottom: 10px; }
+.heirloom-copy h2 { margin: 0 0 12px; font-size: clamp(36px, 4vw, 52px); color: var(--navy); line-height: .98; }
+.heirloom-lead { max-width: 440px; margin: 0 0 20px; color: var(--rosewood); font-size: 14px; line-height: 1.65; }
+.heirloom-active-meta { width: 100%; max-width: 440px; padding: 15px 17px; margin-bottom: 18px; border: 1px solid rgb(198 161 91 / 46%); border-radius: 13px; background: #f8e4d5; box-shadow: 0 8px 20px rgb(83 20 47 / 6%); }
+.heirloom-step-pill { display: inline-flex; align-items: center; padding: 4px 10px; margin-bottom: 8px; border-radius: 999px; background: rgb(83 20 47 / 8%); border: 1px solid rgb(198 161 91 / 52%); color: var(--navy); font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.heirloom-active-meta h3 { margin: 0 0 5px; font-family: var(--font-cormorant), serif; font-size: 24px; font-weight: 600; line-height: 1.08; color: var(--navy); }
+.heirloom-active-meta p { margin: 0; font-size: 13px; line-height: 1.52; color: var(--rosewood); }
+.heirloom-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 15px; margin-bottom: 16px; }
+.heirloom-nav-buttons { display: inline-flex; align-items: center; gap: 8px; }
+.heirloom-nav-btn { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--gold); border-radius: 50%; background: var(--ivory); color: var(--navy); cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+.heirloom-nav-btn:hover { background: var(--navy); border-color: var(--navy); color: var(--ivory); transform: translateY(-1px); }
+.heirloom-dots { display: inline-flex; align-items: center; gap: 6px; }
+.heirloom-dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 999px; background: rgb(83 20 47 / 22%); cursor: pointer; transition: width .22s ease, background .22s ease; }
+.heirloom-dot:hover { background: rgb(83 20 47 / 48%); }
+.heirloom-dot.active { width: 26px; background: var(--navy); }
+.heirloom-expand-link { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border: 1px solid rgb(198 161 91 / 60%); border-radius: 999px; background: #f8e4d5; color: var(--navy); font-size: 11px; font-weight: 600; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.heirloom-expand-link:hover { background: var(--navy); border-color: var(--navy); color: var(--ivory); }
+
+.heirloom-thumbs { display: flex; align-items: center; gap: 8px; max-width: 100%; overflow-x: auto; padding: 3px 2px 4px; }
+.heirloom-thumb { position: relative; flex: 0 0 auto; width: 52px; aspect-ratio: 666 / 871; padding: 0; overflow: hidden; border: 1.5px solid rgb(198 161 91 / 38%); border-radius: 8px; background: #f8e4d5; cursor: pointer; opacity: .62; transition: opacity .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+.heirloom-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.heirloom-thumb span { position: absolute; right: 3px; bottom: 3px; padding: 1px 4px; border-radius: 4px; background: rgb(255 242 229 / 90%); color: var(--navy); font-size: 8px; font-weight: 700; line-height: 1.25; }
+.heirloom-thumb:hover { opacity: .94; border-color: var(--gold); }
+.heirloom-thumb.active { opacity: 1; border-color: var(--navy); transform: translateY(-2px); box-shadow: 0 8px 16px rgb(83 20 47 / 18%); }
+
+.heirloom-stage { position: relative; display: flex; align-items: center; justify-content: center; gap: clamp(10px, 1.8vw, 22px); padding: 10px 6px; }
+.heirloom-main-wrap { position: relative; z-index: 2; flex: 0 1 400px; display: flex; align-items: center; justify-content: center; }
+.heirloom-main-slide { position: relative; width: 100%; aspect-ratio: 666 / 871; padding: 0; overflow: hidden; border: 1.5px solid rgb(198 161 91 / 72%); border-radius: 18px; background: #f8e4d5; cursor: pointer; box-shadow: 0 24px 52px rgb(83 20 47 / 20%), 0 6px 16px rgb(83 20 47 / 10%); transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+.heirloom-main-slide:hover { transform: translateY(-4px); border-color: var(--gold); box-shadow: 0 30px 60px rgb(83 20 47 / 26%), 0 8px 20px rgb(83 20 47 / 12%); }
+.heirloom-main-img { display: block; width: 100%; height: 100%; object-fit: cover; animation: heirloomFade .32s ease both; }
+.heirloom-slide-badge { position: absolute; top: 14px; right: 14px; padding: 4px 10px; border-radius: 999px; background: rgb(255 242 229 / 90%); border: 1px solid rgb(198 161 91 / 65%); color: var(--navy); font-size: 11px; font-weight: 600; letter-spacing: .06em; backdrop-filter: blur(6px); box-shadow: 0 4px 12px rgb(83 20 47 / 14%); }
+.heirloom-stage-arrow { position: absolute; top: 50%; z-index: 3; width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid rgb(198 161 91 / 75%); border-radius: 50%; background: rgb(255 242 229 / 94%); color: var(--navy); cursor: pointer; transform: translateY(-50%); box-shadow: 0 10px 22px rgb(83 20 47 / 18%); backdrop-filter: blur(6px); transition: background .2s ease, color .2s ease, transform .2s ease, border-color .2s ease; }
+.heirloom-stage-arrow:hover { background: var(--navy); border-color: var(--navy); color: var(--ivory); transform: translateY(-50%) scale(1.06); }
+.heirloom-stage-arrow-prev { left: -21px; }
+.heirloom-stage-arrow-next { right: -21px; }
+.heirloom-peek { position: relative; z-index: 1; flex: 0 1 185px; aspect-ratio: 666 / 871; padding: 0; overflow: hidden; border: 1px solid rgb(198 161 91 / 48%); border-radius: 15px; background: #f8e4d5; cursor: pointer; opacity: .72; box-shadow: 0 14px 28px rgb(83 20 47 / 14%); transition: opacity .24s ease, transform .24s ease, border-color .24s ease, box-shadow .24s ease; }
+.heirloom-peek-prev { transform: rotate(-2.5deg) translateX(12px); }
+.heirloom-peek-next { transform: rotate(2.5deg) translateX(-12px); }
+.heirloom-peek img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.heirloom-peek:hover { opacity: .96; border-color: var(--gold); box-shadow: 0 20px 34px rgb(83 20 47 / 20%); }
+.heirloom-peek-prev:hover { transform: rotate(-1.5deg) translateX(6px) scale(1.03); }
+.heirloom-peek-next:hover { transform: rotate(1.5deg) translateX(-6px) scale(1.03); }
+.heirloom-dialog-media img { aspect-ratio: 666 / 871; object-fit: contain; background: #2d1610; }
+@keyframes heirloomFade {
+  from { opacity: .45; transform: scale(.985); }
+  to { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .heirloom-main-img { animation: none; }
+}
+
 .contact-layout { display: grid; grid-template-columns: .88fr 1.12fr; gap: clamp(28px, 5vw, 72px); align-items: stretch; }
 .contact-photo { position: relative; min-height: 680px; overflow: hidden; border-radius: 12px; background: var(--blush); }
 .contact-content { padding: 15px 0 0; }
@@ -364,6 +417,10 @@ dialog.reel-dialog::backdrop { overflow: hidden; overscroll-behavior: contain; b
   .hero-reel-secondary:hover { transform: translateY(-4px); }
   .reel-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .story-hero { grid-template-columns: 1fr; }
+  .heirloom-frame { grid-template-columns: 1fr; gap: 22px; }
+  .heirloom-stage { order: -1; max-width: 620px; margin-inline: auto; width: 100%; }
+  .heirloom-main-wrap { flex: 0 1 340px; }
+  .heirloom-peek { flex: 0 1 140px; }
   .story-mosaic-tile:nth-child(2) { transform: translateY(0); }
   .story-chapter-header { grid-template-columns: 1fr; gap: 10px; }
   .story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -448,6 +505,15 @@ dialog.reel-dialog::backdrop { overflow: hidden; overscroll-behavior: contain; b
   .story-dialog-media { padding: 12px; }
   .story-page { gap: 24px; }
   .story-hero { padding: 24px 18px; gap: 20px; }
+  .heirloom-frame { padding: 20px 0 24px; gap: 18px; }
+  .heirloom-stage { padding: 4px 12px; }
+  .heirloom-peek { display: none; }
+  .heirloom-main-wrap { flex: 0 1 330px; width: 100%; }
+  .heirloom-stage-arrow { width: 38px; height: 38px; }
+  .heirloom-stage-arrow-prev { left: -10px; }
+  .heirloom-stage-arrow-next { right: -10px; }
+  .heirloom-thumbs { gap: 7px; }
+  .heirloom-thumb { width: 46px; }
   .story-hero-mosaic { gap: 8px; }
   .story-mosaic-tile span { inset: auto 6px 8px 6px; font-size: 9px; }
   .story-chapters { gap: 28px; }
