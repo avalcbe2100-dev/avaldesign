@@ -193,7 +193,7 @@ export function StoryShowcase({ chapters }: { chapters: StoryChapter[] }) {
             <div key={chapter.id} className="story-mosaic-tile">
               <img
                 src={chapter.photos[0].image}
-                alt=""
+                alt={`${chapter.category} preview — ${chapter.photos[0].title}`}
                 width={chapter.photos[0].width}
                 height={chapter.photos[0].height}
                 fetchPriority={idx === 0 ? 'high' : undefined}

@@ -1,7 +1,26 @@
+import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Scissors } from 'lucide-react'
+import { JsonLd } from '@/components/json-ld'
+import { buildPageMetadata, getBreadcrumbJsonLd, getWebPageJsonLd } from '@/lib/seo'
 import { getWhatsAppBookingUrl } from '@/lib/studio-info'
+
+const PAGE_TITLE = 'Tailoring & Blouse Stitching in Coimbatore | AVAL DESIGNS'
+const PAGE_DESCRIPTION =
+  'Custom tailoring, blouse stitching, bridal & occasion wear, alterations, and embroidery by founder Rajitha Suresh at Aval Designs, Coimbatore.'
+
+export const metadata: Metadata = buildPageMetadata({
+  path: '/services',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
+  ogImage: {
+    url: '/aval/founder-rajitha-suresh.jpg',
+    width: 1024,
+    height: 1024,
+    alt: 'Portrait of Rajitha Suresh, founder of Aval Designs in Coimbatore',
+  },
+})
 
 const founderSpecialties = [
   'Bespoke Bridal Blouses',
@@ -11,17 +30,30 @@ const founderSpecialties = [
 ]
 
 const services = [
-  { title: 'Garment Designing', detail: 'Creating unique outfit styles and designs.', image: 'service-fashion.png', alt: 'Fashion design image from the supplied visual reference' },
-  { title: 'Blouse Stitching', detail: 'Blouse stitching in various styles.', image: 'service-blouse.png', alt: 'Blouse stitching image from the supplied visual reference' },
-  { title: 'Bridal & Occasion Wear', detail: 'Wedding and party outfits.', image: 'service-bridal.png', alt: 'Occasion wear image from the supplied visual reference' },
+  { title: 'Garment Designing', detail: 'Creating unique outfit styles and designs.', image: 'service-fashion.png', alt: 'Magenta designer outfit with gold floral embroidery fitted on a dressmaker mannequin' },
+  { title: 'Blouse Stitching', detail: 'Blouse stitching in various styles.', image: 'service-blouse.png', alt: 'Red silk designer blouse with intricate gold floral embroidery and a sweetheart neckline' },
+  { title: 'Bridal & Occasion Wear', detail: 'Wedding and party outfits.', image: 'service-bridal.png', alt: 'Crimson bridal fabric draped with ornate gold embroidered borders and sequin detailing' },
   { title: 'Custom Tailoring', detail: 'Stitching garments to individual body measurements.', image: 'portfolio-blouse.png', alt: 'Custom-tailored emerald silk bodice fitted on a dressmaker mannequin', position: 'center 42%' },
-  { title: 'Alterations & Fitting', detail: 'Size and fit adjustments.', image: 'service-alterations.png', alt: 'Tailoring detail from the supplied visual reference' },
-  { title: 'Embroidery & Embellishments', detail: 'Decorative embroidery and detailing.', image: 'service-finishing.png', alt: 'Finishing detail image from the supplied visual reference' },
+  { title: 'Alterations & Fitting', detail: 'Size and fit adjustments.', image: 'service-alterations.png', alt: "Tailor's hands tracing garment pattern lines on paper over blue fabric" },
+  { title: 'Embroidery & Embellishments', detail: 'Decorative embroidery and detailing.', image: 'service-finishing.png', alt: 'Close-up of hand-beaded gold embroidery and sequins along a sheer peach neckline' },
 ]
 
 export default function ServicesPage() {
   return (
     <main className="page-shell inner-page services-page">
+      <JsonLd
+        data={getWebPageJsonLd({
+          path: '/services',
+          name: PAGE_TITLE,
+          description: PAGE_DESCRIPTION,
+        })}
+      />
+      <JsonLd
+        data={getBreadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+        ])}
+      />
       <section className="founder-section" aria-labelledby="founder-heading">
         <div className="founder-visual">
           <div className="founder-frame-backdrop" aria-hidden="true" />
@@ -72,7 +104,7 @@ export default function ServicesPage() {
 
       <section className="services-hero">
         <div><p className="eyebrow eyebrow-light"><span /> OUR SERVICES <span /></p><h2>Tailored Services<br />for Every Occasion</h2><p>From everyday elegance to life&apos;s grandest moments.</p></div>
-        <div className="services-hero-image"><Image src="/aval/service-tailoring.png" alt="Textile craftsmanship shown in the supplied design reference" fill sizes="(max-width: 760px) 100vw, 45vw" className="cover-image" /></div>
+        <div className="services-hero-image"><Image src="/aval/service-tailoring.png" alt="Vintage yellow tailor's measuring tape draped across dark brown fabric" fill sizes="(max-width: 760px) 100vw, 45vw" className="cover-image" /></div>
       </section>
       <section className="service-grid" aria-label="Services">
         {services.map((service) => <Link href={`/contact?service=${encodeURIComponent(service.title)}`} key={service.title} className="service-card">

@@ -1,7 +1,26 @@
+import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Clock3, Gem, MapPin, Phone, Scissors, Shirt, Sparkles } from 'lucide-react'
+import { JsonLd } from '@/components/json-ld'
+import { buildPageMetadata, getWebPageJsonLd } from '@/lib/seo'
 import { STUDIO_INFO, STUDIO_MAP_EMBED_URL, STUDIO_MAP_URL, getWhatsAppBookingUrl } from '@/lib/studio-info'
+
+const PAGE_TITLE = 'AVAL DESIGNS | Fashion & Tailoring in Coimbatore'
+const PAGE_DESCRIPTION =
+  'Aval Designs is a fashion design and custom tailoring studio in Kattoor, Coimbatore. Bespoke blouse stitching, bridal wear, and occasion outfits.'
+
+export const metadata: Metadata = buildPageMetadata({
+  path: '/',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
+  ogImage: {
+    url: '/aval/hero-banner.jpg',
+    width: 2048,
+    height: 682,
+    alt: 'Aval celebrates her — Aval Designs fashion and tailoring studio in Coimbatore',
+  },
+})
 
 const highlights = [
   { label: 'Fashion\nDesigning', Icon: Shirt },
@@ -13,6 +32,13 @@ const highlights = [
 export default function HomePage() {
   return (
     <main>
+      <JsonLd
+        data={getWebPageJsonLd({
+          path: '/',
+          name: PAGE_TITLE,
+          description: PAGE_DESCRIPTION,
+        })}
+      />
       <section className="home-hero page-shell">
         <h1 className="visually-hidden">Aval celebrates her — A mother who crafts for the women who wear their stories boldly.</h1>
         <Image

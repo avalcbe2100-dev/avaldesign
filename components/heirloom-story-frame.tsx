@@ -208,7 +208,7 @@ export function HeirloomStoryFrame({ slides }: { slides: HeirloomSlide[] }) {
             >
               <img
                 src={slide.image}
-                alt=""
+                alt={`Slide ${slide.slideNumber} thumbnail: ${slide.alt}`}
                 width={slide.width}
                 height={slide.height}
                 loading="lazy"
@@ -232,7 +232,7 @@ export function HeirloomStoryFrame({ slides }: { slides: HeirloomSlide[] }) {
         >
           <img
             src={prevSlide.image}
-            alt=""
+            alt={`Previous slide preview: ${prevSlide.alt}`}
             width={prevSlide.width}
             height={prevSlide.height}
           />
@@ -285,7 +285,7 @@ export function HeirloomStoryFrame({ slides }: { slides: HeirloomSlide[] }) {
         >
           <img
             src={nextSlide.image}
-            alt=""
+            alt={`Next slide preview: ${nextSlide.alt}`}
             width={nextSlide.width}
             height={nextSlide.height}
           />
